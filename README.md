@@ -1,3 +1,5 @@
+**USACO Bronze 2021**
+
 https://usaco.org/index.php?page=viewproblem2&cpid=1083
 
 A little known fact about cows is that they have their own version of the alphabet, the "cowphabet". It consists of the 26 letters 'a' through 'z', but when a cow speaks the cowphabet, she lists these letters in a specific ordering that might be different from the order 'abcdefghijklmnopqrstuvwxyz' we are used to hearing.
